@@ -1,0 +1,5 @@
+AI_NIDS_Project/
+├── nids_model.py
+├── nids_main.py
+├── requirements.txt
+└── README.md

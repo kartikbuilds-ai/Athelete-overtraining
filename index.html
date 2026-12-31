@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SENTINEL | Sports Injury Prevention</title>
+
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        SENTINEL<span></span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#features">FEATURES</a>
+        <a href="#analysis">RISK ANALYSIS</a>
+    </nav>
+
+    <button class="nav-button" onclick="scrollToAnalysis()">
+        ANALYZE RISK →
+    </button>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="WhatsApp Video 2026-08-21 at 11.50.31 PM.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-background-text">
+        INJURY<br>
+        PREVENTION
+    </div>
+
+    <div class="hero-content">
+
+        <div class="label">
+            ● AI-ASSISTED SPORTS HEALTH
+        </div>
+
+        <h1>
+            TRAIN SMART.<br>
+            <span>RECOVER STRONGER.</span>
+        </h1>
+
+        <p class="hero-description">
+            Monitor training load, fatigue, recovery and physiological
+            signals to detect injury risk before a minor problem becomes
+            a major setback.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-button"
+                    onclick="scrollToAnalysis()">
+                ANALYZE YOUR RISK →
+            </button>
+
+            <button class="secondary-button"
+                    onclick="scrollToFeatures()">
+                EXPLORE PLATFORM
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-stats">
+
+        <div class="stat">
+            <strong>24/7</strong>
+            <small>RISK MONITORING</small>
+        </div>
+
+        <div class="stat">
+            <strong>AI</strong>
+            <small>ASSISTED ANALYSIS</small>
+        </div>
+
+        <div class="stat">
+            <strong>4+</strong>
+            <small>RISK DIMENSIONS</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ANALYSIS -->
+
+<section class="analysis" id="analysis">
+
+    <div class="analysis-container">
+
+        <div class="analysis-heading">
+
+            <div class="label">
+                ● AI RISK ENGINE
+            </div>
+
+            <h2>
+                DYNAMIC WORKLOAD<br>
+                <span>& RISK ANOMALY</span>
+            </h2>
+
+            <p>
+                Enter the athlete's physiological and training data
+                below to predict overtraining syndrome risk.
+            </p>
+
+        </div>
+
+
+        <!-- PROGRESS -->
+
+        <div class="step-progress">
+
+            <div class="step active" data-step="1">
+                <span>01</span>
+                <small>PROFILE</small>
+            </div>
+
+            <div class="progress-line"></div>
+
+            <div class="step" data-step="2">
+                <span>02</span>
+                <small>TRAINING</small>
+            </div>
+
+            <div class="progress-line"></div>
+
+            <div class="step" data-step="3">
+                <span>03</span>
+                <small>RECOVERY</small>
+            </div>
+
+            <div class="progress-line"></div>
+
+            <div class="step" data-step="4">
+                <span>04</span>
+                <small>BIOMARKERS</small>
+            </div>
+
+        </div>
+
+
+        <!-- BACKEND FORM -->
+
+        <form id="riskForm">
+
+
+            <!-- CARD 1 -->
+
+            <div class="form-step active-step" id="step1">
+
+                <div class="step-heading">
+
+                    <div class="big-number">
+                        01
+                    </div>
+
+                    <div>
+                        <span>ATHLETE PROFILE</span>
+
+                        <h3>
+                            Tell us about the athlete
+                        </h3>
+                    </div>
+
+                </div>
+
+
+                <div class="step-fields">
+
+
+                    <div class="input-group">
+
+                        <label for="sportType">
+                            PRIMARY DISCIPLINE
+                        </label>
+
+                        <select id="sportType"
+                                name="SportType"
+                                required>
+
+                            <option value="" disabled selected>
+                                Select Sport / Discipline...
+                            </option>
+
+                            <optgroup label="Running">
+                                <option value="run_sprint">
+                                    Sprinting (100m-400m)
+                                </option>
+
+                                <option value="run_middle">
+                                    Middle Distance (800m-3K)
+                                </option>
+
+                                <option value="run_5k_10k">
+                                    Long Distance (5K - 10K)
+                                </option>
+
+                                <option value="run_marathon">
+                                    Marathon / Half-Marathon
+                                </option>
+
+                                <option value="run_trail">
+                                    Trail & Ultra Running
+                                </option>
+                            </optgroup>
+
+                            <optgroup label="Other Endurance">
+
+                                <option value="cycling_road">
+                                    Road Cycling
+                                </option>
+
+                                <option value="cycling_mtb">
+                                    Mountain Biking
+                                </option>
+
+                                <option value="triathlon">
+                                    Triathlon / Ironman
+                                </option>
+
+                                <option value="swimming">
+                                    Swimming
+                                </option>
+
+                                <option value="rowing">
+                                    Rowing
+                                </option>
+
+                            </optgroup>
+
+                            <optgroup label="Strength & Mixed">
+
+                                <option value="crossfit">
+                                    CrossFit / Functional Fitness
+                                </option>
+
+                                <option value="weightlifting">
+                                    Olympic Weightlifting
+                                </option>
+
+                                <option value="other">
+                                    Other Sport
+                                </option>
+
+                            </optgroup>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="age">
+                            AGE (YEARS)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="age"
+                            name="Age"
+                            min="14"
+                            max="80"
+                            required
+                            placeholder="Enter age"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="injuryHistory">
+                            PRIOR INJURY HISTORY?
+                        </label>
+
+                        <select
+                            id="injuryHistory"
+                            name="InjuryHistory"
+                            required>
+
+                            <option value="0">
+                                No (0)
+                            </option>
+
+                            <option value="1">
+                                Yes (1)
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="navigation-buttons">
+
+                    <div></div>
+
+                    <button
+                        type="button"
+                        class="continue-btn"
+                        onclick="nextStep(1)">
+
+                        CONTINUE
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div class="form-step" id="step2">
+
+                <div class="step-heading">
+
+                    <div class="big-number">
+                        02
+                    </div>
+
+                    <div>
+
+                        <span>TRAINING METRICS</span>
+
+                        <h3>
+                            How hard are you training?
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="step-fields">
+
+                    <div class="input-group">
+
+                        <label for="trainingHours">
+                            TRAINING HOURS PER WEEK
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            id="trainingHours"
+                            name="TrainingHoursPerWeek"
+                            required
+                            placeholder="e.g. 12"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="trainingIntensity">
+                            AVG TRAINING INTENSITY (1-10)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            min="1"
+                            max="10"
+                            id="trainingIntensity"
+                            name="TrainingIntensity"
+                            required
+                            placeholder="1 - 10"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="loadVariation">
+                            LOAD VARIATION (%)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            id="loadVariation"
+                            name="LoadVariation"
+                            required
+                            placeholder="e.g. 15"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="navigation-buttons">
+
+                    <button
+                        type="button"
+                        class="back-btn"
+                        onclick="previousStep(2)">
+                        ← BACK
+                    </button>
+
+                    <button
+                        type="button"
+                        class="continue-btn"
+                        onclick="nextStep(2)">
+
+                        CONTINUE
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+
+            <div class="form-step" id="step3">
+
+                <div class="step-heading">
+
+                    <div class="big-number">
+                        03
+                    </div>
+
+                    <div>
+
+                        <span>RECOVERY & LIFESTYLE</span>
+
+                        <h3>
+                            How well is the athlete recovering?
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="step-fields">
+
+                    <div class="input-group">
+
+                        <label for="restHours">
+                            REST HOURS PER WEEK
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            id="restHours"
+                            name="RestHoursPerWeek"
+                            required
+                            placeholder="e.g. 56"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="sleepQuality">
+                            SLEEP QUALITY SCORE (1-10)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            min="1"
+                            max="10"
+                            id="sleepQuality"
+                            name="SleepQualityScore"
+                            required
+                            placeholder="1 - 10"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="nutritionScore">
+                            NUTRITION SCORE (1-10)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            min="1"
+                            max="10"
+                            id="nutritionScore"
+                            name="NutritionScore"
+                            required
+                            placeholder="1 - 10"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="navigation-buttons">
+
+                    <button
+                        type="button"
+                        class="back-btn"
+                        onclick="previousStep(3)">
+                        ← BACK
+                    </button>
+
+                    <button
+                        type="button"
+                        class="continue-btn"
+                        onclick="nextStep(3)">
+
+                        CONTINUE
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 4 -->
+
+            <div class="form-step" id="step4">
+
+                <div class="step-heading">
+
+                    <div class="big-number">
+                        04
+                    </div>
+
+                    <div>
+
+                        <span>PHYSIOLOGICAL BIOMARKERS</span>
+
+                        <h3>
+                            Final performance indicators
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="step-fields biomarker-fields">
+
+
+                    <div class="input-group">
+
+                        <label for="hrRest">
+                            RESTING HEART RATE (BPM)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="hrRest"
+                            name="HeartRateRest"
+                            required
+                            placeholder="e.g. 72"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="hrv">
+                            HEART RATE VARIABILITY (HRV MS)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            id="hrv"
+                            name="HeartRateVar"
+                            required
+                            placeholder="e.g. 48"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="cortisol">
+                            CORTISOL LEVEL (µG/DL)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.01"
+                            id="cortisol"
+                            name="CortisolLevel"
+                            required
+                            placeholder="Enter value"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="testosterone">
+                            TESTOSTERONE LEVEL (NG/DL)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            id="testosterone"
+                            name="TestosteroneLevel"
+                            required
+                            placeholder="Enter value"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="ckLevel">
+                            CREATINE KINASE (CK) (U/L)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="1"
+                            id="ckLevel"
+                            name="CKLevel"
+                            required
+                            placeholder="Enter value"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="moodScore">
+                            MOOD SCORE (1-10)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="0.1"
+                            min="1"
+                            max="10"
+                            id="moodScore"
+                            name="MoodScore"
+                            required
+                            placeholder="1 - 10"
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="reactionTime">
+                            REACTION TIME (MS)
+                        </label>
+
+                        <input
+                            type="number"
+                            step="1"
+                            id="reactionTime"
+                            name="ReactionTime"
+                            required
+                            placeholder="e.g. 250"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="navigation-buttons">
+
+                    <button
+                        type="button"
+                        class="back-btn"
+                        onclick="previousStep(4)">
+                        ← BACK
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="analyze-button">
+
+                        ANALYZE WORKLOAD & PREDICT RISK
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+
+        <!-- BACKEND RESULT ID — DO NOT CHANGE -->
+
+        <div id="result-panel"></div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features" id="features">
+
+    <div class="section-header">
+
+        <div>
+
+            <div class="label">
+                ● WHAT WE MONITOR
+            </div>
+
+            <h2 class="section-title">
+                BUILT FOR<br>
+                <span>ATHLETE SAFETY</span>
+            </h2>
+
+        </div>
+
+        <p class="section-description">
+            Our platform combines training, recovery and physiological
+            information to identify changing injury and fatigue patterns.
+        </p>
+
+    </div>
+
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <span class="feature-number">01</span>
+
+            <h3>
+                AI RISK<br>
+                PREDICTION
+            </h3>
+
+            <p>
+                Analyze athlete data and identify patterns associated
+                with increasing injury or overtraining risk.
+            </p>
+
+            <a href="#analysis" class="feature-link">
+                LEARN MORE →
+            </a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <span class="feature-number">02</span>
+
+            <h3>
+                WORKLOAD<br>
+                MONITORING
+            </h3>
+
+            <p>
+                Track training hours, intensity and workload variation
+                to detect sudden changes in training stress.
+            </p>
+
+            <a href="#analysis" class="feature-link">
+                LEARN MORE →
+            </a>
+
+        </div>
+
+
+        <div class="feature-card active">
+
+            <span class="feature-number">03</span>
+
+            <h3>
+                RECOVERY<br>
+                INTELLIGENCE
+            </h3>
+
+            <p>
+                Combine sleep, nutrition, mood, HRV and recovery
+                indicators into a single athlete profile.
+            </p>
+
+            <a href="#analysis" class="feature-link">
+                LEARN MORE →
+            </a>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <span class="feature-number">04</span>
+
+            <h3>
+                RETURN TO<br>
+                PLAY
+            </h3>
+
+            <p>
+                Maintain injury history and recovery information
+                to support safer return-to-training decisions.
+            </p>
+
+            <a href="#analysis" class="feature-link">
+                LEARN MORE →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="logo">
+        SENTINEL<span></span>
+    </div>
+
+    <p>
+        AI-assisted sports injury prevention & recovery platform.
+    </p>
+
+    <span>
+        © 2026 SENTINEL
+    </span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
